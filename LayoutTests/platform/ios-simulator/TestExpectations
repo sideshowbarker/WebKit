@@ -20,6 +20,9 @@
 # FairPlay Streaming is not supported on simulators
 ipc/cocoa/legacy-cdm-session-avcontentkeysession-destruction-race.html [ Skip ]
 
+# Spatial portals are not supported on simulators
+fast/events/touch/ios/touch-event-regions-layer-tree/spatial-portal-action-orbit.html [ Skip ]
+
 webkit.org/b/329245 webgl/video-formats/upload-path-av1-420-bt709-videorange.html [ Failure ]
 webkit.org/b/329236 webkit.org/b/329245 webgl/video-formats/upload-path-h264-420-bt709-videorange-frag-mse.html [ Failure ]
 webkit.org/b/329245 webgl/video-formats/upload-path-h264-422-bt709-videorange.html [ Failure ]
