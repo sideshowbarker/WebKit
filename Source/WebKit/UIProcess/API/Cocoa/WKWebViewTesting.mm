@@ -1202,7 +1202,7 @@ static void dumpCALayer(TextStream& ts, CALayer *layer, bool traverse, _WKCALaye
 
 + (void)_setApplicationBundleIdentifier:(NSString *)bundleIdentifier
 {
-    setApplicationBundleIdentifierOverride(String(bundleIdentifier));
+    setApplicationBundleIdentifierOverride(StringImpl::create(bundleIdentifier).get());
 }
 
 + (void)_clearApplicationBundleIdentifierTestingOverride
